@@ -298,7 +298,7 @@ file_test_runner = "0.7.3"
 flaky_test = "=0.2.2"
 fqdn = "0.3.4"
 hickory-client = "0.25.0-alpha.4"
-hickory-proto = "0.25.0-alpha.4"
+hickory-proto = "0.25.0-alpha.5"
 hickory-server = "0.25.0-alpha.4"
 idna = "1.0.3"
 image = { version = "0.25.4", default-features = false }
