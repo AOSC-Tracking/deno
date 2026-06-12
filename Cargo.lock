@@ -10713,8 +10713,6 @@ dependencies = [
 [[package]]
 name = "v8"
 version = "149.3.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "65a9ff61a9b12e7b2559a7b1e5e1515e379a999c97a65b9356b936307b7f687a"
 dependencies = [
  "bindgen 0.72.1",
  "bitflags 2.9.3",
